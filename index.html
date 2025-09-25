@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>💰 My Expense Tracker</h2>
+
+    <!-- Add Expense Form -->
+    <input type="text" id="title" placeholder="Expense Title">
+    <input type="number" id="amount" placeholder="Amount">
+    <select id="category">
+      <option value="Food">Food</option>
+      <option value="Travel">Travel</option>
+      <option value="Shopping">Shopping</option>
+      <option value="Bills">Bills</option>
+    </select>
+    <button onclick="addExpense()">Add Expense</button>
+
+    <!-- Filter & Sort -->
+    <h3>Filters & Sorting</h3>
+    <select id="filter" onchange="applyFilterSort()">
+      <option value="All">All Categories</option>
+      <option value="Food
